@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saffron House - Restaurant Template</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,serif;background:#140d08;color:#f7ead8;overflow-x:hidden}
+a{color:inherit;text-decoration:none}nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;padding:20px 6vw;background:linear-gradient(#000d,transparent)}
+.logo{letter-spacing:.34em;color:#e8a94c;font-weight:bold}.links a{margin-left:26px;font-family:Arial,sans-serif;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:120px 20px 70px;background:radial-gradient(circle at 50% 24%,#8a4a12,#2a1607 45%,#140d08 76%)}
+.plate{width:210px;height:210px;margin:0 auto 8px;border-radius:50%;background:radial-gradient(circle,#fff7e8 0 34%,#e8dcc4 35% 52%,#b99b67 53% 58%,transparent 59%);position:relative;animation:float 4s ease-in-out infinite;box-shadow:0 34px 70px #000b}
+.plate:before{content:'';position:absolute;inset:56px;border-radius:50%;background:conic-gradient(#d95d28,#f2b544,#7a9a2e,#b63a1e,#d95d28);filter:saturate(1.15)}
+@keyframes float{50%{transform:translateY(-14px) rotate(2deg)}}
+.eyebrow{letter-spacing:.46em;color:#e8a94c;font-family:Arial,sans-serif;font-size:.76rem;text-transform:uppercase}
+h1{font-size:clamp(3rem,9vw,6.6rem);line-height:1;margin:16px 0;font-weight:500}h1 em{color:#e8a94c}
+.hero p{max-width:620px;margin:auto;color:#ddc9ab;line-height:1.75;font-size:1.1rem}.btn{display:inline-block;margin:28px 6px 0;padding:15px 32px;border-radius:999px;background:linear-gradient(135deg,#f2b544,#b45f12);color:#2a1607;font-family:Arial,sans-serif;font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem;transition:.3s}
+.btn.ghost{background:transparent;border:1px solid #e8a94c;color:#f7ead8}.btn:hover{transform:translateY(-3px)}
+section{padding:96px 6vw}h2{font-size:clamp(2.2rem,6vw,3.9rem);font-weight:500;text-align:center;margin:0 0 12px}.sub{text-align:center;color:#c9b28d;margin-bottom:48px}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px;max-width:1120px;margin:auto}
+.col{background:#1e130a;border:1px solid #e8a94c33;border-radius:24px;padding:30px}.col h3{color:#e8a94c;letter-spacing:.22em;text-transform:uppercase;font-family:Arial,sans-serif}
+.item{padding:15px 0;border-bottom:1px dashed #e8a94c33}.item:last-child{border:0}.item b{display:flex;justify-content:space-between;gap:14px}.item b span{color:#e8a94c}.item p{color:#c9b28d;margin:6px 0 0;line-height:1.55}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;max-width:1120px;margin:auto}
+.g{height:260px;border-radius:24px;position:relative;overflow:hidden;transition:.35s}.g:hover{transform:translateY(-9px) scale(1.02)}
+.g:after{content:attr(data-label);position:absolute;left:20px;bottom:16px;font-size:1.35rem;text-shadow:0 2px 14px #000}
+.g1{background:radial-gradient(circle at 35% 30%,#ffd98a,#b45f12 55%,#351a05)}.g2{background:conic-gradient(from 40deg,#5d7a1e,#d9b544,#7a2b12,#5d7a1e)}
+.g3{background:linear-gradient(150deg,#2a1607,#a33d16 55%,#f2b544)}.g4{background:radial-gradient(circle at 70% 22%,#fff0d0,#8a4a12 48%,#1e0f04)}
+.reserve{max-width:760px;margin:auto;background:#1e130a;border:1px solid #e8a94c44;border-radius:28px;padding:38px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:640px){form{grid-template-columns:1fr}.links{display:none}}
+input,select{padding:15px;border-radius:13px;border:1px solid #e8a94c3d;background:#140d08;color:#f7ead8;font:inherit;width:100%}
+form button{grid-column:1/-1;border:0;border-radius:999px;padding:16px;background:linear-gradient(135deg,#f2b544,#b45f12);font-weight:900;cursor:pointer}
+#msg{color:#9be15d;text-align:center}footer{text-align:center;padding:46px;color:#a68f68;border-top:1px solid #e8a94c26}
+.reveal{opacity:0;transform:translateY(42px);transition:opacity .85s,transform .85s}.reveal.show{opacity:1;transform:none}
+</style></head><body>
+<nav><a class="logo" href="#">SAFFRON HOUSE</a><div class="links"><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#reserve">Reserve</a></div></nav>
+<header class="hero"><div><div class="plate"></div><div class="eyebrow">Fine Dining · Est. 2026</div>
+<h1>Where flavour<br>becomes <em>ceremony.</em></h1><p>An elegant restaurant template with menu sections, gallery cards and a reservation form - free and open source.</p>
+<a class="btn" href="#reserve">Book a table</a><a class="btn ghost" href="#menu">View menu</a></div></header>
+<section id="menu"><h2 class="reveal">Our Menu</h2><p class="sub reveal">Seasonal, local and made to order.</p><div class="menu">
+<div class="col reveal"><h3>Starters</h3>
+<div class="item"><b>Charred Citrus Salad <span>$14</span></b><p>Blood orange, fennel, whipped feta, herb oil.</p></div>
+<div class="item"><b>Golden Soup <span>$12</span></b><p>Roasted squash, saffron cream, toasted seeds.</p></div>
+<div class="item"><b>Seared Scallops <span>$19</span></b><p>Brown butter, cauliflower silk, lemon pearls.</p></div></div>
+<div class="col reveal"><h3>Mains</h3>
+<div class="item"><b>Saffron Risotto <span>$26</span></b><p>Carnaroli rice, aged parmesan, crispy sage.</p></div>
+<div class="item"><b>Ember Chicken <span>$29</span></b><p>Smoked jus, charred greens, golden potatoes.</p></div>
+<div class="item"><b>Garden Tagine <span>$24</span></b><p>Spiced vegetables, almond couscous, mint yoghurt.</p></div></div>
+<div class="col reveal"><h3>Desserts</h3>
+<div class="item"><b>Honey Panna Cotta <span>$13</span></b><p>Wildflower honey, bee pollen, almond tuile.</p></div>
+<div class="item"><b>Dark Chocolate Fondant <span>$15</span></b><p>Molten centre, salted caramel, cocoa nib.</p></div>
+<div class="item"><b>Poached Pear <span>$12</span></b><p>Vanilla, warm spices, mascarpone cloud.</p></div></div></div></section>
+<section id="gallery"><h2 class="reveal">Gallery</h2><p class="sub reveal">CSS-gradient artwork - swap in your own photos.</p><div class="gallery">
+<div class="g g1 reveal" data-label="Signature Plating"></div><div class="g g2 reveal" data-label="Garden Fresh"></div>
+<div class="g g3 reveal" data-label="From the Ember Grill"></div><div class="g g4 reveal" data-label="Candlelit Evenings"></div></div></section>
+<section id="reserve"><h2 class="reveal">Reserve a Table</h2><p class="sub reveal">Reservation form UI - connect your booking service.</p>
+<div class="reserve reveal"><form id="form"><input required placeholder="Your name"><input required type="tel" placeholder="Phone">
+<input required type="date"><input required type="time" value="19:00">
+<select><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select>
+<select><option>Indoor</option><option>Terrace</option><option>Private room</option></select>
+<button>Request reservation</button></form><p id="msg"></p></div></section>
+<footer>Saffron House template - open source under the MIT licence. Free to use with credit.</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('form').onsubmit=e=>{e.preventDefault();document.getElementById('msg').textContent='Thank you! This demo form does not book yet - connect your reservation service here.';e.target.reset()};
+</script></body></html>
